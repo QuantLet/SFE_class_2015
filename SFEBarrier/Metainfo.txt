@@ -30,4 +30,6 @@ Example:
 - 1: 'Down and Out Option: [200, 0.05, 0.03, 100, 1]'
 - 2: 'Up and Out Option:   [200, 0.05, 0.03, 300, 2]'
 - 3: 'Down and In Option:  [200, 0.05, 0.03, 125, 3]'
-- 4: 'Up and In Option:    [200, 0.05, 0.03, 275, 4]' 
+- 4: 'Up and In Option:    [200, 0.05, 0.03, 275, 4]'
+
+SFE6:             'Wolfgang Karl Härdle, 2026/12/23. Run SFE6_Barrier.py to reproduce the transparent Chapter 33 figures. See SFE6.md for parameters, DAX data provenance, numerical benchmarks and the monitoring exercise.'
