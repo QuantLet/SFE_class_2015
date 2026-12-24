@@ -35,6 +35,8 @@ Example:
 - 3: 'Down and In Option:  [200, 0.05, 0.03, 125, 3]'
 - 4: 'Up and In Option:    [200, 0.05, 0.03, 275, 4]'
 
+SFE6: Wolfgang Karl Härdle, 2026/12/23. Run SFE6_Barrier.py to reproduce the transparent Chapter 33 figures. See SFE6.md for parameters, DAX data provenance, numerical benchmarks and the monitoring exercise.
+
 ```
 <div align="center">
 <img src="https://raw.githubusercontent.com/QuantLet/SFE_class_2015/master/SFEBarrier/Down%20and%20In.png" alt="Image" />
@@ -42,6 +44,34 @@ Example:
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/QuantLet/SFE_class_2015/master/SFEBarrier/Down%20and%20Out.png" alt="Image" />
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/QuantLet/SFE_class_2015/master/SFEBarrier/SFE6_QuantLet.png" alt="Image" />
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/QuantLet/SFE_class_2015/master/SFEBarrier/SFEBarrier_213.png" alt="Image" />
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/QuantLet/SFE_class_2015/master/SFEBarrier/SFEBarrier_214.png" alt="Image" />
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/QuantLet/SFE_class_2015/master/SFEBarrier/SFEBarrier_215.png" alt="Image" />
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/QuantLet/SFE_class_2015/master/SFEBarrier/SFEBarrier_216.png" alt="Image" />
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/QuantLet/SFE_class_2015/master/SFEBarrier/SFEBarrier_217.png" alt="Image" />
+</div>
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/QuantLet/SFE_class_2015/master/SFEBarrier/SFEBarrier_218.png" alt="Image" />
 </div>
 
 <div align="center">
